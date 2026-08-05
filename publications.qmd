@@ -12,9 +12,13 @@ format:
 
 <h5>2026</h5>
 
-[**Kirchner-Häusler, A.**]{style="color:#F2B09B;"}, Park, J., Joshanloo, M., Takayama, M., Takano, S., Uchida, Y., Case, B., Lomas, T., Padgett, R. N., Johnson, B. R., & VanderWeele, T. J. (forthcoming). The state of well-being in Japan: A multidimensional examination using data from the Global Flourishing Study. [Manuscript accepted at International Journal of Wellbeing].
+Ceylan-Batur, S., Üzümcüoğlu, Y., Kaya, C., Gunaratne, S., & [**Kirchner-Häusler, A.**]{style="color:#F2B09B;"} (2026). Stereotype activation and attitudes toward women drivers: Comparing Türkiye, the UK, and Japan. [Manuscript submitted for publication at Social Psychology]. 
 
-Uchida, Y., & [**Kirchner-Häusler, A.**]{style="color:#F2B09B;"} (2025). A Cultural Lens on Romantic Dependence: Commentary on Wahring, Simpson, & Van Lange (2025). Behavioral and Brain Sciences, 49, e129.
+Freeman, J. D., [**Kirchner-Häusler, A.**]{style="color:#F2B09B;"}, Uskul, A. K., Vignoles, V. L., Cross, S. E., Wohl, M. J. A., Rodríguez-Bailón, R., Pagilaro, S., Kafetsios, K., Gezici-Yalçın, M., Harb, C., Psaltis, C., Miniesy, R., Rabie, D., Na, J., Ishii, K., Uchida, Y., Matamoros-Lima, J., Teresi, M., ... Karamaouna, P. (2026). Honor at stake: Cultural and personal values shape perceptions of apology across 15 countries. [Manuscript submitted for publication at Personality and Social Psychology Bulletin].
+
+[**Kirchner-Häusler, A.**]{style="color:#F2B09B;"}, Park, J., Joshanloo, M., Takayama, M., Takano, S., Uchida, Y., Case, B., Lomas, T., Padgett, R. N., Johnson, B. R., & VanderWeele, T. J. (2026). The state of well-being in Japan: A multidimensional examination using data from the Global Flourishing Study. [Manuscript accepted at International Journal of Wellbeing].
+
+Uchida, Y., & [**Kirchner-Häusler, A.**]{style="color:#F2B09B;"} (2026). A Cultural Lens on Romantic Dependence: Commentary on Wahring, Simpson, & Van Lange (2025). Behavioral and Brain Sciences, 49, e129.
 
 <h5>2025</h5>
 

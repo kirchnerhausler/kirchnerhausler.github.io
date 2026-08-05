@@ -52,7 +52,3 @@ Although anthropological work has produced early work on the cultural uniqueness
 #### {{< iconify garden:interlocking-rings-fill-16 size=xl >}} **Culture, Emotions, & Relationships**
 
 Western and East-Asian cultures emphasize different ideas about how to build and maintain relationships: Relationships in Western cultures focus on individual needs, and happiness, whereas relationships in East-Asian cultures focus on relatedness and social harmony (Rothbaum et al., 2000). As a consequence, the most prominent feelings in these relationships should also vary, supporting partners in maintaining relationships in culturally appropriate ways. Previous studies have indeed shown meaningful cultural differences in the emotion norms and experiences of individuals (Miyamoto, Ma, & Wilken, 2017), but how these differences play out in actual relationships is still unclear. We aim to fill this gap by studying cultural differences in emotions in the context of romantic couples, focusing on emotional dynamics (Boiger, Kirchner-Häusler et al., 2022) and positive and negative feelings (Kirchner-Häusler et al., 2022).
-
-#### [{{< iconify famicons:layers size=xl >}} **The Role of Social Networks for Culture**]{style="color:#F2B09B;"}
-
-TBD

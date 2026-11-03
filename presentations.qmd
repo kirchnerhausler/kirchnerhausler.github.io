@@ -14,11 +14,23 @@ format:
 ::: {.columns}
 
 ::: {.column width="40%"}
+Congress of the Japanese Psychological Association, Tokyo, Japan
+:::
+
+::: {.column width="60%"}
+[**How Cultural Norms Shape Psychology: New Insights from Cultural Psychology**]{style="color:#F2B09B;"} (Co-Chair)
+:::
+
+:::
+
+::: {.columns}
+
+::: {.column width="40%"}
 International Congress of the International Association for Cross-Cultural Psychology, Leuven, Belgium
 :::
 
 ::: {.column width="60%"}
-[**Rethinking Japan through the Mediterranean: New Perspectives on Cultural Diversity**]{style="color:#F2B09B;"}
+[**Rethinking Japan through the Mediterranean: New Perspectives on Cultural Diversity**]{style="color:#F2B09B;"} (Chair)
 :::
 
 :::
